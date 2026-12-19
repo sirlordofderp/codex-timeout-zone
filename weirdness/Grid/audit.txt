@@ -1,0 +1,9 @@
+'Grid.noAssoc' depends on axioms: [propext, Quot.sound]
+'Grid.first' does not depend on any axioms
+'Grid.shift' does not depend on any axioms
+'Grid.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.forcedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.divisor' depends on axioms: [propext, Quot.sound]
+'Grid.converse' depends on axioms: [propext, Quot.sound]
+'Grid.iffDivisor' depends on axioms: [propext, Quot.sound]
+'Grid.noHalf' depends on axioms: [propext, Quot.sound]

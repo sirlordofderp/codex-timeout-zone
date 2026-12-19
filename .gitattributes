@@ -1,0 +1,2 @@
+# Keep archived source and audit bytes stable on every platform.
+weirdness/** -text

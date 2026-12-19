@@ -1,0 +1,10 @@
+Partitions 115975
+  classes for 0..9 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0) distinct 1
+  classes for 0..9 (0, 1, 1, 1, 1, 1, 1, 1, 1, 1) distinct 2
+  classes for 0..9 (0, 1, 2, 0, 1, 2, 0, 1, 2, 0) distinct 3
+  classes for 0..9 (0, 1, 2, 3, 1, 2, 3, 1, 2, 3) distinct 4
+  classes for 0..9 (0, 1, 2, 3, 4, 5, 6, 7, 8, 0) distinct 9
+  classes for 0..9 (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) distinct 10
+Compatible 6
+Separate 0 from 9 and 1 from 4 1
+200 rational depth tests and 20000 checks of decimal normalization passed

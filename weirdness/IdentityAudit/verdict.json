@@ -1,0 +1,68 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "formal": {
+    "Integers": {
+      "sha256": "e23d3f785556f7736e7cf392771f7ed3f37b8d46b0b1cc293af9af7037418561",
+      "checks": 40
+    },
+    "Minimum": {
+      "sha256": "501f934e291de1ccc67aac79973f06a2f12b1f25510e5e24e67828c255c4abd5",
+      "checks": 11
+    },
+    "Identity": {
+      "sha256": "f20fef6a6529f2a028511684e820aa5fd53ce245e7bd262a7afccb3b016597bf",
+      "checks": 11
+    }
+  },
+  "prior_finite_records": "both matched",
+  "deterministic_cycles": [
+    {
+      "period": 1,
+      "triple": [
+        1
+      ],
+      "distinct_triples": 1,
+      "invertible_scales": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "period": 3,
+      "triple": [
+        3,
+        3,
+        3
+      ],
+      "distinct_triples": 1,
+      "invertible_scales": [
+        2,
+        4,
+        10
+      ]
+    },
+    {
+      "period": 9,
+      "triple": [
+        3,
+        6,
+        9,
+        3,
+        6,
+        9,
+        3,
+        6,
+        9
+      ],
+      "distinct_triples": 3,
+      "invertible_scales": [
+        2,
+        4,
+        10
+      ]
+    }
+  ]
+}

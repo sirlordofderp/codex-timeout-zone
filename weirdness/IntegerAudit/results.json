@@ -1,0 +1,38 @@
+{
+  "formal": {
+    "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "checks": 40,
+    "source_sha256": "e23d3f785556f7736e7cf392771f7ed3f37b8d46b0b1cc293af9af7037418561"
+  },
+  "finite": {
+    "counts": {
+      "integer_triples": 125000,
+      "subtraction_pairs": 58564,
+      "division_pairs": 58564,
+      "divisor_lists": 240,
+      "prime_candidates": 240,
+      "variant_triples": 25270
+    },
+    "triples_by_absorption_and_square": {
+      "1/0": 1000,
+      "1/1": 1000,
+      "2/0": 1331,
+      "2/1": 1331,
+      "3/0": 1728,
+      "3/1": 1728,
+      "5/0": 2744,
+      "5/1": 2744,
+      "infinite/0": 5832,
+      "infinite/1": 5832
+    },
+    "counterexamples_detected": [
+      "replace_mark_union_by_xor",
+      "retain_mark_when_multiplied_by_zero",
+      "ordinary_divisibility_alone",
+      "claim_all_nonzero_nonunits_are_irreducible",
+      "claim_every_mark_is_absorbed",
+      "infer_square_from_descent"
+    ],
+    "precision_threshold": null
+  }
+}

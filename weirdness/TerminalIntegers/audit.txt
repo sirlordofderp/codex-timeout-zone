@@ -1,0 +1,9 @@
+'Terminal.least' depends on axioms: [propext, Quot.sound]
+'Terminal.smaller' does not depend on any axioms
+'Terminal.distinct' does not depend on any axioms
+'Terminal.fixed' depends on axioms: [propext]
+'Terminal.add_shift' depends on axioms: [propext]
+'Terminal.no_tenth' depends on axioms: [propext, Quot.sound]
+'Terminal.no_half' depends on axioms: [propext, Quot.sound]
+'Terminal.no_product' depends on axioms: [propext, Quot.sound]
+'Terminal.forced' does not depend on any axioms

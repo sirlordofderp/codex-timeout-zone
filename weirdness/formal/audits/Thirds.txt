@@ -1,0 +1,12 @@
+'Thirds.cube_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.single_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.short_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.common_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.arbitrary_width_fails' does not depend on any axioms
+'Thirds.cyclic_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.wraps_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thirds.stable_residue' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Thirds.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]

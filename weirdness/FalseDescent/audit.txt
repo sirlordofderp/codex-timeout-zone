@@ -1,0 +1,11 @@
+'Minimum.positive' does not depend on any axioms
+'Minimum.least' does not depend on any axioms
+'Minimum.tiny' does not depend on any axioms
+'Minimum.scale_fixed' depends on axioms: [propext]
+'Minimum.square_fixed' depends on axioms: [propext]
+'Minimum.add_fixed' depends on axioms: [propext]
+'Minimum.plus_visible' depends on axioms: [propext]
+'Minimum.unique_tenth' does not depend on any axioms
+'Minimum.forced' does not depend on any axioms
+'Minimum.cycle' does not depend on any axioms
+'Minimum.correction' does not depend on any axioms

@@ -1,0 +1,7 @@
+'TerminalMonge.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMonge.noncollinear' depends on axioms: [propext, Classical.choice, Quot.sound]

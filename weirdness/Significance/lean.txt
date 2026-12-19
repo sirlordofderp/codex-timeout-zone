@@ -1,0 +1,3 @@
+'Endpoint.product_cases' does not depend on any axioms
+'Endpoint.mono' depends on axioms: [propext]
+'Endpoint.witness' depends on axioms: [propext]

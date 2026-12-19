@@ -1,0 +1,3 @@
+6055 expressions x 511 sets = 3094105 evaluations
+341 sets exact throughout, 170 fail as predicted, 120616 individual mismatches
+384 endpoint sample checks passed. Finite samples do not prove convergence.

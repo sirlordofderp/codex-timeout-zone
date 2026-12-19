@@ -1,0 +1,7 @@
+'SmallField.polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallField.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallField.transcendence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallField.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallField.no_algebraic_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SmallField.product_obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SmallField.factors' depends on axioms: [propext, Classical.choice, Quot.sound]

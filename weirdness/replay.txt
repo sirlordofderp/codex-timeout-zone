@@ -1,0 +1,13 @@
+Kernels.lean 3
+Grid.lean 9
+Endpoint.lean 3
+Terminal.lean 9
+TerminalOne.lean 6
+Weirdness.lean 12
+PASS. Prior controls reproduced. Formal checks by module: {'Integers': {'sha256': 'e23d3f785556f7736e7cf392771f7ed3f37b8d46b0b1cc293af9af7037418561', 'checks': 40}, 'Minimum': {'sha256': '501f934e291de1ccc67aac79973f06a2f12b1f25510e5e24e67828c255c4abd5', 'checks': 11}, 'Identity': {'sha256': 'f20fef6a6529f2a028511684e820aa5fd53ce245e7bd262a7afccb3b016597bf', 'checks': 11}}
+Periods and distinct triple counts: [(1, 1), (3, 1), (9, 3)]
+
+Significance matches
+Grid matches
+Monge matches
+formal matches
