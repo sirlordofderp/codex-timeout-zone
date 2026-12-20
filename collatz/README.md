@@ -43,6 +43,10 @@ Every distinct turn of a proposed nontrivial cycle must satisfy a ninth-power in
 
 A Lean proof shows that an odd state $x$ and $4x+1$ cannot both occur on the same cycle. It yields a tenth-power bound and an infinite family of exclusions beyond the ninth-power screen. With independent Python replay, this checkpoint rules out nontrivial primitive cycles through 4,295 odd inputs. [Original test plan](phase-12-plan/README.md).
 
+### [XIII · A resumable cycle screen](13-loop-verifier/README.md)
+
+Two descent checks extend the verified range. Adjacent rational bounds translate each checkpoint into a lower bound on the number of odd inputs in a possible cycle.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
