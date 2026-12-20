@@ -23,6 +23,10 @@ The fifth signal forces a drop below the starting number by that time for starts
 
 This separate calculation connects every radix to the decimal cycle. A smallest counterexample would lie in 15 residue classes modulo 144, with exactly three odd roots in every four-square representation. The replay covers 18 new checks and 108 earlier checks. The cumulative counts above cover the signal argument.
 
+## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
+
+A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
+
 ## Reproduce the checks
 
 The [shared Lean sources](formal) are byte-identical across overlapping checkpoints. Each report directory has its own audit script, log and SHA-256 manifest. Paths in the manifests are relative to that directory. Counts include supporting lemmas. Each count includes previous checks.
