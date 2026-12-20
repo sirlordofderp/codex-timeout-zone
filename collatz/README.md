@@ -31,6 +31,10 @@ The odd-only inverse forest separates paths to 1 from exits beyond the bound. Le
 
 All 2,357 required exits from the previous run connect to 1. Lean proves the conditional filter chain for any cutoff. A separate certificate replay covers the first million positive starts.
 
+### [X · Exact checklist and reciprocal endpoints](10-endpoint-checklist/README.md)
+
+Lean checks the equivalence between Collatz and two remaining descent claims. The reciprocal pair distinguishes a fixed least failure from starts that keep moving outward. The checklist separates the open proofs from equivalent ways to finish.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.

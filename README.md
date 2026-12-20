@@ -8,6 +8,8 @@ Can five inequalities along one trajectory force descent? Trevor Ponto proposed 
 
 [Read the Collatz research plan](collatz/RESEARCH-PLAN.md) for the next proposed test on surviving starts.
 
+[Collatz proof checklist](collatz/10-endpoint-checklist/README.md) shows the two remaining cases and the exact reciprocal test.
+
 ## [₩ · The Weirdness](weirdness/README.md)
 
 Can a decimal end in 1 after infinitely many zeros? Explore what it takes to give that digit a value, make it the smallest positive element and bring ten copies back to one. The construction works in a specified arithmetic where adding the same quantity can reverse an inequality.
