@@ -47,6 +47,10 @@ A Lean proof shows that an odd state $x$ and $4x+1$ cannot both occur on the sam
 
 Two descent checks extend the verified range. Adjacent rational bounds translate each checkpoint into a lower bound on the number of odd inputs in a possible cycle.
 
+### [Phase XIV plan · A smaller start before a crossing](phase-14-plan/README.md)
+
+A written transfer lemma uses the reciprocal scale to rule out a family of possible least starts. The next test concerns paths that leave the one-step interval forever.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
