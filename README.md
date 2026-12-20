@@ -4,7 +4,7 @@ Mathematical research initiated by Trevor Ponto. Codex contributed arguments, co
 
 ## [Collatz · Hollow Purple Integer Approach](collatz/README.md)
 
-Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. Proving they occur for every start remains open.
+Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. The [delayed-start bounds](collatz/06-delayed-starts/README.md) count how many can still be waiting. Proving the signals occur for every start remains open.
 
 ## [₩ · The Weirdness](weirdness/README.md)
 

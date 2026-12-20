@@ -6,6 +6,8 @@ For the shortcut map, halve even inputs and replace odd inputs by $(3x+1)/2$. St
 
 The fifth signal forces a drop below the starting number by that time for starts of at least 128. The seed 135 has four signals before dropping, so the deadline is sharp. The smaller seeds have a separate finite check. The remaining question is whether **every** start above 1 produces five signals.
 
+[Checkpoint VI](06-delayed-starts/README.md) bounds the fraction still waiting for signal five at step 4,096 between $10^{-68}$ and $10^{-55}$ in every block of $2^{4096}$ starts. These figures combine exact computations and written arguments. The separate Lean upper bound is $10^{-21}$.
+
 ## Read in order
 
 | Checkpoint | Result | Cumulative Lean checks |
@@ -15,6 +17,7 @@ The fifth signal forces a drop below the starting number by that time for starts
 | [III · Finite prefixes](03-finite-prefixes/README.md) | Every prefix can work even though no fixed positive seed works | 104 |
 | [IV · Balance](04-balance/README.md) | Balanced windows force repetition and constrain cycles | 135 |
 | [V · Hollow Purple](05-hollow-purple/README.md) | Reciprocal identity and [five-signal equivalence](formal/Threshold.lean) | 179 |
+| [VI · Delayed starts](06-delayed-starts/README.md) | Bounds for every odd stride and a lower bound on delayed words | 199 |
 
 ## Reproduce the checks
 
@@ -23,7 +26,7 @@ The [shared Lean sources](formal) are byte-identical across overlapping checkpoi
 Use Lean 4.8.0 with a built, clean [Mathlib checkout](https://github.com/leanprover-community/mathlib4/tree/b5eba595428809e96f3ed113bc7ba776c5f801ac). Run the following from that checkout with an absolute path to this repository.
 
 ```sh
-lake env python -B /path/to/codex-timeout-zone/collatz/05-hollow-purple/audit.py
+lake env python -B /path/to/codex-timeout-zone/collatz/06-delayed-starts/audit.py
 ```
 
 The runner compiles fresh copies with trust level zero and audits the axiom reports. Run the Python experiments from their chapter directories. The local verification is separate from an official proof of [the open target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture).
