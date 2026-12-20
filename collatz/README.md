@@ -51,6 +51,10 @@ Two descent checks extend the verified range. Adjacent rational bounds translate
 
 For starts at least $3^K$, a smaller start meeting the path within $K$ steps on each side can be converted to a witness that respects the reciprocal scale. The 12-step test removes 25.75% of the remaining density. A family of arbitrarily long initial climbs survives the 27-step search. [Original plan](phase-14-plan/README.md).
 
+### [XV plan · A meeting deadline for both failure cases](phase-15-plan/README.md)
+
+Test one sufficient theorem against hard inputs before investing in a general proof. The deadline remains conjectural.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
