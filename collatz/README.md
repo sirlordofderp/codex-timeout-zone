@@ -39,6 +39,10 @@ Lean checks the equivalence between Collatz and two remaining descent claims. Th
 
 Every distinct turn of a proposed nontrivial cycle must satisfy a ninth-power inequality. The new test excludes additional pairs of periods and odd counts. The chapter also proves the two-step descent from the reciprocal plus one in every even base.
 
+## [Next phase · Can a parity word close the loop?](phase-12-plan/README.md)
+
+The plan bounds the possible cycle minima for three test pairs, then compares a direct check with an inverse search using both ends of the word. The target counts are checked. Cycle exclusions remain to be proved.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
