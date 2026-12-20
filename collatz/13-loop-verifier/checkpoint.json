@@ -1,9 +1,9 @@
 {
-  "completed_blocks": 152,
-  "through": 40802189311,
-  "minimum_odd_inputs": 190537,
-  "lower_ratio": "176251/111202",
-  "upper_ratio": "125743/79335",
-  "first_ratio_in_relaxation": "301994/190537",
+  "completed_blocks": 38220,
+  "through": 10259603128319,
+  "minimum_odd_inputs": 10781274,
+  "lower_ratio": "16785921/10590737",
+  "upper_ratio": "301994/190537",
+  "first_ratio_in_relaxation": "17087915/10781274",
   "source": "ede24877dccc763facee538df232d37ae363849b2f67fa78d516e715b3184afe:5de38d2c2542015519f316e791c8fe62205a169cbbc99958af4eb5490d907748"
 }

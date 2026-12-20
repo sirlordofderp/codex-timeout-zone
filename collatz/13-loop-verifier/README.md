@@ -2,7 +2,7 @@
 
 Trevor Ponto proposed using the local machine to extend the [interval tests](https://github.com/sirlordofderp/codex-timeout-zone/tree/9900d92ce5f035659f4c6764c54c2df45da3b69b/collatz/12-cycle-intervals) between research sessions. Codex implemented the scanner and the rational bound. This is a computational extension of the previous Lean inequality. It leaves both the universal cycle and escape questions open.
 
-**Published snapshot.** The two scans covered every start from 2 through **40,802,189,311**. Together with the ninth-power inequality this requires at least **190,537 odd inputs** in a nontrivial primitive cycle. The [snapshot](checkpoint.json) records a completed prefix. Live runs can extend it. No record or priority claim is intended.
+**Published snapshot.** The two scans covered every start from 2 through **10,259,603,128,319**. Together with the ninth-power inequality this requires at least **10,781,274 odd inputs** in a nontrivial primitive cycle. The five-hour run completed 38,220 consecutive blocks. The [snapshot](checkpoint.json) records the final range and rational bounds. The separate integer check verifies the bound given that range. No record or priority claim is intended.
 
 ## Check what was ruled out
 
@@ -29,11 +29,11 @@ $$
 
 ## Run on Windows
 
-Use Python 3.10+ and the 64-bit .NET Framework 4 compiler with System.Numerics. In PowerShell from the folder containing the scripts, check the ratio and reproduce the published prefix in a fresh folder.
+Use Python 3.10+ and the 64-bit .NET Framework 4 compiler with System.Numerics. In PowerShell from the folder containing the scripts, check the ratio and reproduce the published prefix in a fresh folder. The replay command allows up to 24 hours for slower hardware and stops when all 38,220 blocks finish. Check that the replay reached the published endpoint.
 
 ~~~powershell
 python -B check.py
-python -B run.py --folder replay --blocks 152 --workers 4 --hours 5
+python -B run.py --folder replay --blocks 38220 --workers 4 --hours 24
 python -B check.py replay/status.json
 ~~~
 
