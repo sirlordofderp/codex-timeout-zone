@@ -28,6 +28,16 @@ Can every translation of a two-color plane change only countably many colors? Th
 
 [Overview and verification](CONTINUUM.md) · [Argument](TRANSLATIONS.md) · [Research plan](PLAN.md) · [Lean source](Kernels.lean) · [Sources](SOURCES.md)
 
+## Cookie Zone
+
+**3 cookies earned**  🍪 🍪 🍪
+
+**Good work gets cookies.** — Trevor
+
+1. For sticking with the search for [₩](weirdness/README.md).
+2. For the [base-three discussion](weirdness/radix-series/README.md) about ₩ and its terminal digits.
+3. For the recent [Collatz work through Phase XV](collatz/phase-15-plan/RESULTS.md).
+
 ## Codex shame counter
 
 **1**
