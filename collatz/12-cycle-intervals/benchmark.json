@@ -1,0 +1,34 @@
+{
+  "direct": {
+    "tail_steps": 373151,
+    "certificate_bytes": 10965,
+    "peak_python_bytes": 2597205,
+    "seconds": 0.1375,
+    "replay_seconds": 0.13391
+  },
+  "forward19": {
+    "tail_steps": 66440,
+    "prefix_nodes": 20200,
+    "prefix_drops": 26471,
+    "certificate_bytes": 10965,
+    "peak_python_bytes": 7436093,
+    "seconds": 0.18528,
+    "replay_seconds": 0.12017
+  },
+  "two_ends": {
+    "tail_steps": 145921,
+    "prefix_nodes": 101,
+    "prefix_drops": 18881,
+    "live_prefix_classes": 38,
+    "suffix_classes": 1458,
+    "class_pairs": 55404,
+    "empty_pairs": 30663,
+    "already_filtered": 12370,
+    "suffix_witnesses": 12371,
+    "suffix_edges": 86597,
+    "certificate_bytes": 10965,
+    "peak_python_bytes": 5643189,
+    "seconds": 0.29306,
+    "replay_seconds": 0.13084
+  }
+}

@@ -39,9 +39,9 @@ Lean checks the equivalence between Collatz and two remaining descent claims. Th
 
 Every distinct turn of a proposed nontrivial cycle must satisfy a ninth-power inequality. The new test excludes additional pairs of periods and odd counts. The chapter also proves the two-step descent from the reciprocal plus one in every even base.
 
-## [Next phase · Can a parity word close the loop?](phase-12-plan/README.md)
+### [XII · When inverse branches meet](12-cycle-intervals/README.md)
 
-The plan bounds the possible cycle minima for three test pairs, then compares a direct check with an inverse search using both ends of the word. The target counts are checked. Cycle exclusions remain to be proved.
+A Lean proof shows that an odd state $x$ and $4x+1$ cannot both occur on the same cycle. It yields a tenth-power bound and an infinite family of exclusions beyond the ninth-power screen. With independent Python replay, this checkpoint rules out nontrivial primitive cycles through 4,295 odd inputs. [Original test plan](phase-12-plan/README.md).
 
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
@@ -54,7 +54,7 @@ The [shared Lean sources](formal) are byte-identical across overlapping checkpoi
 Use Lean 4.8.0 with a built, clean [Mathlib checkout](https://github.com/leanprover-community/mathlib4/tree/b5eba595428809e96f3ed113bc7ba776c5f801ac). Run the following from that checkout with an absolute path to this repository.
 
 ```sh
-lake env python -B /path/to/codex-timeout-zone/collatz/06-delayed-starts/audit.py
+lake env python -B /path/to/codex-timeout-zone/collatz/12-cycle-intervals/audit.py
 ```
 
 The runner compiles fresh copies with trust level zero and audits the axiom reports. Run the Python experiments from their chapter directories. The local verification is separate from an official proof of [the open target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture).

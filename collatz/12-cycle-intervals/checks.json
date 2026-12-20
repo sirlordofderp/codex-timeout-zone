@@ -1,0 +1,70 @@
+{
+  "range_checked": 1000000,
+  "through_odd": 4295,
+  "pairs_through_4096": [
+    [
+      2966,
+      4701
+    ],
+    [
+      3631,
+      5755
+    ]
+  ],
+  "next_pair": [
+    4296,
+    6809
+  ],
+  "next_cap": 1876997,
+  "rows": [
+    {
+      "odd": 94,
+      "period": 149,
+      "low": 2048,
+      "high": 3206,
+      "local": 144,
+      "rejected_local": 1015,
+      "predecessors": 0,
+      "first_drops": 144,
+      "into_base": 0,
+      "max_steps": 80,
+      "sum_steps": 1623,
+      "unresolved": 0,
+      "returns": 0
+    },
+    {
+      "odd": 2966,
+      "period": 4701,
+      "low": 1000001,
+      "high": 1161959,
+      "local": 20245,
+      "rejected_local": 141714,
+      "predecessors": 10123,
+      "first_drops": 10122,
+      "into_base": 8820,
+      "max_steps": 224,
+      "sum_steps": 120588,
+      "unresolved": 0,
+      "returns": 0
+    },
+    {
+      "odd": 3631,
+      "period": 5755,
+      "low": 1000001,
+      "high": 1500011,
+      "local": 62502,
+      "rejected_local": 437509,
+      "predecessors": 31250,
+      "first_drops": 31252,
+      "into_base": 16690,
+      "max_steps": 224,
+      "sum_steps": 371528,
+      "unresolved": 0,
+      "returns": 0
+    }
+  ],
+  "distinct_starts": 31396,
+  "compressed_bytes": 10965,
+  "digest": "cfc1536fe3a9fe9ece94048a8373b5c01dea3cf2d95b3e90017644665624d235",
+  "bad_streams_rejected": 3
+}
