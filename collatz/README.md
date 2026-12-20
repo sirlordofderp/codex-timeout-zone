@@ -35,6 +35,10 @@ All 2,357 required exits from the previous run connect to 1. Lean proves the con
 
 Lean checks the equivalence between Collatz and two remaining descent claims. The reciprocal pair distinguishes a fixed least failure from starts that keep moving outward. The checklist separates the open proofs from equivalent ways to finish.
 
+### [XI · Disconnected cycles and the reciprocal plus one](11-cycle-screen/README.md)
+
+Every distinct turn of a proposed nontrivial cycle must satisfy a ninth-power inequality. The new test excludes additional pairs of periods and odd counts. The chapter also proves the two-step descent from the reciprocal plus one in every even base.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
