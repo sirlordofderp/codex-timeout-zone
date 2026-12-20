@@ -1,0 +1,21 @@
+{
+  "climb": {
+    "depth": 27,
+    "base": 89241795446991486975,
+    "stride": 1023490369077469249536,
+    "inverse_nodes": 555043,
+    "self_ties": 27
+  },
+  "restart": {
+    "target": 2068507,
+    "original": 1452777,
+    "restart": 1089583,
+    "original_steps": 9,
+    "new_steps": 7
+  },
+  "turns": {
+    "transient": 32131,
+    "first_cycle": 254,
+    "second_cycle": 255
+  }
+}

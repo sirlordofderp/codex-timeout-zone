@@ -14,6 +14,8 @@ Can five inequalities along one trajectory force descent? Trevor Ponto proposed 
 
 [Inverse branches and cycle intervals](collatz/12-cycle-intervals/README.md) adds a tenth-power bound and independently replays the finite exclusion through 4,295 odd inputs.
 
+[Smaller starts and reciprocal scales](collatz/14-scale-transfer/README.md) proves when a shared state is enough to rule out a proposed least counterexample and shows where a fixed search depth fails.
+
 ## [₩ · The Weirdness](weirdness/README.md)
 
 Can a decimal end in 1 after infinitely many zeros? Explore what it takes to give that digit a value, make it the smallest positive element and bring ten copies back to one. The construction works in a specified arithmetic where adding the same quantity can reverse an inequality.

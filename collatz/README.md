@@ -47,9 +47,9 @@ A Lean proof shows that an odd state $x$ and $4x+1$ cannot both occur on the sam
 
 Two descent checks extend the verified range. Adjacent rational bounds translate each checkpoint into a lower bound on the number of odd inputs in a possible cycle.
 
-### [Phase XIV plan · A smaller start before a crossing](phase-14-plan/README.md)
+### [XIV · A smaller start before a crossing](14-scale-transfer/README.md)
 
-A written transfer lemma uses the reciprocal scale to rule out a family of possible least starts. The next test concerns paths that leave the one-step interval forever.
+For starts at least $3^K$, a smaller start meeting the path within $K$ steps on each side can be converted to a witness that respects the reciprocal scale. The 12-step test removes 25.75% of the remaining density. A family of arbitrarily long initial climbs survives the 27-step search. [Original plan](phase-14-plan/README.md).
 
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
@@ -62,7 +62,7 @@ The [shared Lean sources](formal) are byte-identical across overlapping checkpoi
 Use Lean 4.8.0 with a built, clean [Mathlib checkout](https://github.com/leanprover-community/mathlib4/tree/b5eba595428809e96f3ed113bc7ba776c5f801ac). Run the following from that checkout with an absolute path to this repository.
 
 ```sh
-lake env python -B /path/to/codex-timeout-zone/collatz/12-cycle-intervals/audit.py
+lake env python -B /path/to/codex-timeout-zone/collatz/14-scale-transfer/audit.py
 ```
 
 The runner compiles fresh copies with trust level zero and audits the axiom reports. Run the Python experiments from their chapter directories. The local verification is separate from an official proof of [the open target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture).
