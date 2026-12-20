@@ -27,6 +27,10 @@ This separate calculation connects every radix to the decimal cycle. A smallest 
 
 The odd-only inverse forest separates paths to 1 from exits beyond the bound. Lean checks why excluding the next odd number as a smallest failure leads back to the original survivor. The finite forest counts have separate integer checks.
 
+### [IX · Filter chain and shared branches](09-filter-chain/README.md)
+
+All 2,357 required exits from the previous run connect to 1. Lean proves the conditional filter chain for any cutoff. A separate certificate replay covers the first million positive starts.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.

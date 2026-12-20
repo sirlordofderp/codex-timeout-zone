@@ -1,0 +1,18 @@
+{
+  "limit": 1000000,
+  "search": {
+    "bridge_records": 3695,
+    "exit_cache_hits": 73,
+    "fresh_odd_links": 18231,
+    "longest_fresh_path": 80,
+    "met_cached_bridge": 126,
+    "met_original_tree": 2158,
+    "searched_exits": 2284
+  },
+  "stages": {
+    "distinct_exits": 2357,
+    "neighbor": 69444,
+    "residue": 104167,
+    "unattached_starts": 3641
+  }
+}
