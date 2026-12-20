@@ -51,9 +51,9 @@ Two descent checks extend the verified range. Adjacent rational bounds translate
 
 For starts at least $3^K$, a smaller start meeting the path within $K$ steps on each side can be converted to a witness that respects the reciprocal scale. The 12-step test removes 25.75% of the remaining density. A family of arbitrarily long initial climbs survives the 27-step search. [Original plan](phase-14-plan/README.md).
 
-### [XV plan · A meeting deadline for both failure cases](phase-15-plan/README.md)
+### [XV · A variable-length meeting before the first halving](phase-15-plan/RESULTS.md)
 
-Test one sufficient theorem against hard inputs before investing in a general proof. The deadline remains conjectural.
+A Lean-checked formula gives a smaller meeting on an infinite subfamily of the depth-27 obstruction. A separate written argument limits coverage during the initial climb. The [twelve-step-per-bit conjecture](phase-15-plan/README.md) remains open.
 
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 

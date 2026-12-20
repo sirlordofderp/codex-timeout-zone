@@ -1,0 +1,108 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+Cached MovingUnit.lean 2c1e26d960767cb2b4770b0a8b390b5401bf239c11ea27817f8fe3e3421102b5
+Cached Crossing.lean 84d47df7f93600e50c8461fcb0873263233f1a1558b1d31b3d5d5c53a49f9ba4
+Cached Density.lean 1baf0b5f529578f7d2b1fa6277bae1d38b805ebd0b5683c8160e906b028451ef
+Cached Escape.lean 3cbbe7ce82b5ae56ba532cb5ac063f3571a10354b115e4ff5d96316684d7183b
+Cached Frontier.lean 12fb815bbb78d63e4c6610a19dbd6a5f94f21e94fec4a0fadb41237c3afb7057
+Cached Cycle.lean 67b50e68d11ee425379e751adefa19f5c5586578c38389290872023ae37e8a68
+RadixSeries.lean 7f913abe01c60ad213654a6d2780449deaf3d143eeb00d8678e8f9471c485a81 18
+'MovingUnit.radix_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.ratio_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.reciprocal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.tail_has_sum' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.ones_has_sum' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.all_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.finite_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_zero_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.recovered_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.weighted_full' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.any_base_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.all_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_last_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.scaled_tail_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+RadixSquares.lean b1d2e554cb0e9b2f3b79a0153dcf8a3cf5df01925d8c79f4fa102a2009470bd9 5
+'MovingUnit.scale_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.radix_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.all_base_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.recover_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.square_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+Marks.lean 1199f48295c5da66e173746a096b6f1698bc5db556de8890f688358c2d90d293 6
+'MovingUnit.add_mark' depends on axioms: [propext]
+'MovingUnit.mul_mark' depends on axioms: [propext]
+'MovingUnit.four_read' depends on axioms: [propext]
+'MovingUnit.radix_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.terminal_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_common_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareSieve.lean df61d7e76b7fbb5c45c4e2a42b4db24db013184aa4239be230846c8bbacbd1ca 7
+'MovingUnit.forward_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.backward_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.square_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.survivor_count' depends on axioms: [propext, Quot.sound]
+'MovingUnit.decimal_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.decimal_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.three_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+InverseForest.lean 7b7872952a8216bb56ec2cf260f556168744598c5b4e643a0a29931418f0081f 7
+'MovingUnit.lift_reaches' does not depend on any axioms
+'MovingUnit.filter_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.cleared_images_iff' depends on axioms: [Classical.choice, propext, Quot.sound]
+'MovingUnit.all_evens_iff' depends on axioms: [Classical.choice, propext, Quot.sound]
+'MovingUnit.inverse_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.inverse_sibling' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.inverse_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chain.lean b06bdb78aae09755e1c7297e732d854334f051bfe38c8140ab43f4f68059d991 7
+'MovingUnit.after_step' does not depend on any axioms
+'MovingUnit.after_steps' does not depend on any axioms
+'MovingUnit.from_branch' does not depend on any axioms
+'MovingUnit.reuse_branch' does not depend on any axioms
+'MovingUnit.initial_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.neighbor_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.chain_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+Waiting.lean c669f7c23cf89273b44ca3013ec94cf4fb91c948855e911173a53788b8742b26 9
+'MovingUnit.odd_factor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lateSeed_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lateSeed_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.waiting_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.waiting_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.loop_forever' does not depend on any axioms
+'MovingUnit.eventually_small' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.wait_growth' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.wait_sticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Endpoints.lean c94ad16eb5dc4cbc1dd7097314ea1016c9055b1088a47beb77fa1681b20d85d2 9
+'MovingUnit.seq_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.flip' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.upper_infinite' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.lower_tiny' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.recover_index' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.mark_tiny' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.fixed_failure' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.endpoint_iff' depends on axioms: [Quot.sound, propext, Classical.choice]
+OddEndpoint.lean e7974c9a82cd3e4db6e7acfcfcbfbbcd6d708f6b813834eac1f6b18dae9b2004 6
+'MovingUnit.two_power_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.repeated_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.plus_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.plus_inverse' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.hyper_drop' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.hyper_after' depends on axioms: [Quot.sound, propext, Classical.choice]
+Cached Ordinary.lean b3995503617c168d1c6e3c890ae4d12d77191c51312c8dd36b5fa5995fea1162
+Deadline.lean b8dd1e1d797b7e59dc16a906395ea9224108ae85724c5612f69f311dd5964a58 6
+'MovingUnit.meeting_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.deadline_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shorter_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.loop_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.loop_splice_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.splice_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+AnchorLift.lean 6aa36f649ecb6c76899b7a656046d880802e4eee7ed397b65ec9d7f03f114362 4
+'MovingUnit.remove_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.anchor_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.must_use_more_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.anchor_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+InverseWeight.lean 34a8aa2baa0ca5ddb0bb974c1bddc997be5e57fb9c1f942b2fc6460a5b673d3a 2
+'MovingUnit.weight_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.weight_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 86 named checks in this run.

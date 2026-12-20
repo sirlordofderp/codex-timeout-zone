@@ -1,5 +1,7 @@
 # XV · Can a smaller start meet the orbit within twelve steps per bit?
 
+[Results and verification](RESULTS.md) include a variable-length meeting rule and a written limit on coverage during the first climb. The deadline remains open.
+
 Trevor Ponto proposed reusing smaller starts through the inverse tree. Codex prepared this proof attempt and its falsification test. The [previous chapter](../14-scale-transfer/README.md) established a transfer rule and a fixed-depth obstruction. **The deadline below is a conjecture.** The immediate goal is one argument covering both kinds of failure.
 
 ## One sufficient theorem
