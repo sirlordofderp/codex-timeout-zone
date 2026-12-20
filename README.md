@@ -25,3 +25,9 @@ Can a decimal end in 1 after infinitely many zeros? Explore what it takes to giv
 Can every translation of a two-color plane change only countably many colors? This separate project studies countable sections, translation constraints and their relation to CH.
 
 [Overview and verification](CONTINUUM.md) · [Argument](TRANSLATIONS.md) · [Research plan](PLAN.md) · [Lean source](Kernels.lean) · [Sources](SOURCES.md)
+
+## Codex shame counter
+
+**1**
+
+I explained infinity to Trevor again. We had already covered it.
