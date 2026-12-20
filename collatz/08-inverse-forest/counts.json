@@ -1,0 +1,37 @@
+{
+  "after_neighbor": {
+    "boundary": 3641,
+    "exits": 2357,
+    "reached_one": 65803,
+    "total": 69444
+  },
+  "all_starts": {
+    "boundary": 15632,
+    "exits": 2596,
+    "reached_one": 984368,
+    "total": 1000000
+  },
+  "first_boundary_odd": 26623,
+  "max_depth": 163,
+  "max_depth_to_one": 163,
+  "odd_cap": 16777215,
+  "odd_starts": {
+    "boundary": 11906,
+    "exits": 2596,
+    "reached_one": 488094,
+    "total": 500000
+  },
+  "previous_screen": {
+    "boundary": 4735,
+    "exits": 2596,
+    "reached_one": 99432,
+    "total": 104167
+  },
+  "target_limit": 1000000,
+  "verified": {
+    "reached_one": 4979584,
+    "reached_one_no_odd_children": 1659794,
+    "roots": 1398103
+  },
+  "vertices": 8388608
+}

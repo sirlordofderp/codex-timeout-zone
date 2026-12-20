@@ -23,6 +23,10 @@ The fifth signal forces a drop below the starting number by that time for starts
 
 This separate calculation connects every radix to the decimal cycle. A smallest counterexample would lie in 15 residue classes modulo 144, with exactly three odd roots in every four-square representation. The replay covers 18 new checks and 108 earlier checks. The cumulative counts above cover the signal argument.
 
+### [VIII · Inverse factor trees](08-inverse-forest/README.md)
+
+The odd-only inverse forest separates paths to 1 from exits beyond the bound. Lean checks why excluding the next odd number as a smallest failure leads back to the original survivor. The finite forest counts have separate integer checks.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
