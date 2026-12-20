@@ -2,6 +2,10 @@
 
 Mathematical research initiated by Trevor Ponto. Codex contributed arguments, counterexamples, experiments and Lean verification.
 
+## [Collatz · Hollow Purple Integer Approach](collatz/README.md)
+
+Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. Proving they occur for every start remains open.
+
 ## [₩ · The Weirdness](weirdness/README.md)
 
 Can a decimal end in 1 after infinitely many zeros? Explore what it takes to give that digit a value, make it the smallest positive element and bring ten copies back to one. The construction works in a specified arithmetic where adding the same quantity can reverse an inequality.

@@ -1,0 +1,305 @@
+{
+  "openings": {
+    "capped_full_words": {
+      "3": 9,
+      "4": 1,
+      "2": 10
+    },
+    "seed_135": [
+      135,
+      203,
+      305,
+      458,
+      229,
+      344,
+      172,
+      86
+    ],
+    "signals": [
+      1,
+      2,
+      4,
+      6,
+      7
+    ]
+  },
+  "delayed": [
+    27,
+    47,
+    63
+  ],
+  "starts": 65536,
+  "gate_later_than_drop": 3,
+  "gate_before_one": 65534,
+  "crossing_and_drop_differ": 0,
+  "records": {
+    "early_large": {
+      "n": 57591,
+      "first_cross": 5,
+      "fifth": 7,
+      "pre_drop": 3,
+      "first_drop": 5,
+      "first_gate": 5,
+      "first_one": 51,
+      "ordinary_steps": 73,
+      "early_large": 33,
+      "last_large_pulse": [
+        49,
+        4
+      ],
+      "required": 67,
+      "certificate": 113
+    },
+    "first_one": {
+      "n": 52527,
+      "first_cross": 18,
+      "fifth": 147,
+      "pre_drop": 2,
+      "first_drop": 18,
+      "first_gate": 18,
+      "first_one": 214,
+      "ordinary_steps": 339,
+      "early_large": 12,
+      "last_large_pulse": [
+        212,
+        4
+      ],
+      "required": 66,
+      "certificate": 316
+    },
+    "ordinary_steps": {
+      "n": 52527,
+      "first_cross": 18,
+      "fifth": 147,
+      "pre_drop": 2,
+      "first_drop": 18,
+      "first_gate": 18,
+      "first_one": 214,
+      "ordinary_steps": 339,
+      "early_large": 12,
+      "last_large_pulse": [
+        212,
+        4
+      ],
+      "required": 66,
+      "certificate": 316
+    },
+    "certificate": {
+      "n": 52527,
+      "first_cross": 18,
+      "fifth": 147,
+      "pre_drop": 2,
+      "first_drop": 18,
+      "first_gate": 18,
+      "first_one": 214,
+      "ordinary_steps": 339,
+      "early_large": 12,
+      "last_large_pulse": [
+        212,
+        4
+      ],
+      "required": 66,
+      "certificate": 316
+    },
+    "first_gate": {
+      "n": 35655,
+      "first_cross": 135,
+      "fifth": 142,
+      "pre_drop": 4,
+      "first_drop": 135,
+      "first_gate": 135,
+      "first_one": 204,
+      "ordinary_steps": 323,
+      "early_large": 15,
+      "last_large_pulse": [
+        202,
+        4
+      ],
+      "required": 64,
+      "certificate": 296
+    }
+  },
+  "examples": [
+    {
+      "n": 1,
+      "first_cross": 2,
+      "fifth": 5,
+      "pre_drop": 0,
+      "first_drop": null,
+      "first_gate": null,
+      "first_one": 0,
+      "ordinary_steps": 0,
+      "early_large": 0,
+      "last_large_pulse": null,
+      "required": 8,
+      "certificate": 10
+    },
+    {
+      "n": 2,
+      "first_cross": 1,
+      "fifth": 5,
+      "pre_drop": 0,
+      "first_drop": 1,
+      "first_gate": 1,
+      "first_one": 1,
+      "ordinary_steps": 1,
+      "early_large": 0,
+      "last_large_pulse": null,
+      "required": 11,
+      "certificate": 17
+    },
+    {
+      "n": 3,
+      "first_cross": 4,
+      "fifth": 5,
+      "pre_drop": 3,
+      "first_drop": 4,
+      "first_gate": 4,
+      "first_one": 5,
+      "ordinary_steps": 7,
+      "early_large": 3,
+      "last_large_pulse": [
+        3,
+        4
+      ],
+      "required": 13,
+      "certificate": 17
+    },
+    {
+      "n": 7,
+      "first_cross": 7,
+      "fifth": 7,
+      "pre_drop": 4,
+      "first_drop": 7,
+      "first_gate": 7,
+      "first_one": 11,
+      "ordinary_steps": 16,
+      "early_large": 6,
+      "last_large_pulse": [
+        9,
+        4
+      ],
+      "required": 17,
+      "certificate": 27
+    },
+    {
+      "n": 27,
+      "first_cross": 59,
+      "fifth": 68,
+      "pre_drop": 3,
+      "first_drop": 59,
+      "first_gate": 65,
+      "first_one": 70,
+      "ordinary_steps": 111,
+      "early_large": 5,
+      "last_large_pulse": [
+        68,
+        4
+      ],
+      "required": 25,
+      "certificate": 104
+    },
+    {
+      "n": 31,
+      "first_cross": 56,
+      "fifth": 65,
+      "pre_drop": 2,
+      "first_drop": 56,
+      "first_gate": 56,
+      "first_one": 67,
+      "ordinary_steps": 106,
+      "early_large": 5,
+      "last_large_pulse": [
+        65,
+        4
+      ],
+      "required": 25,
+      "certificate": 101
+    },
+    {
+      "n": 135,
+      "first_cross": 7,
+      "fifth": 7,
+      "pre_drop": 4,
+      "first_drop": 7,
+      "first_gate": 7,
+      "first_one": 28,
+      "ordinary_steps": 41,
+      "early_large": 15,
+      "last_large_pulse": [
+        26,
+        4
+      ],
+      "required": 33,
+      "certificate": 58
+    },
+    {
+      "n": 703,
+      "first_cross": 81,
+      "fifth": 85,
+      "pre_drop": 2,
+      "first_drop": 81,
+      "first_gate": 81,
+      "first_one": 108,
+      "ordinary_steps": 170,
+      "early_large": 13,
+      "last_large_pulse": [
+        106,
+        4
+      ],
+      "required": 42,
+      "certificate": 160
+    },
+    {
+      "n": 6171,
+      "first_cross": 58,
+      "fifth": 90,
+      "pre_drop": 3,
+      "first_drop": 58,
+      "first_gate": 58,
+      "first_one": 165,
+      "ordinary_steps": 261,
+      "early_large": 9,
+      "last_large_pulse": [
+        163,
+        4
+      ],
+      "required": 54,
+      "certificate": 249
+    },
+    {
+      "n": 65535,
+      "first_cross": 48,
+      "fifth": 64,
+      "pre_drop": 2,
+      "first_drop": 48,
+      "first_gate": 48,
+      "first_one": 86,
+      "ordinary_steps": 130,
+      "early_large": 18,
+      "last_large_pulse": [
+        84,
+        4
+      ],
+      "required": 67,
+      "certificate": 178
+    },
+    {
+      "n": 65536,
+      "first_cross": 1,
+      "fifth": 5,
+      "pre_drop": 0,
+      "first_drop": 1,
+      "first_gate": 1,
+      "first_one": 16,
+      "ordinary_steps": 16,
+      "early_large": 14,
+      "last_large_pulse": [
+        14,
+        4
+      ],
+      "required": 67,
+      "certificate": 114
+    }
+  ]
+}

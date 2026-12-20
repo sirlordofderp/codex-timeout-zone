@@ -1,0 +1,4 @@
+60000 rational comparisons passed for each of the two tests.
+Start 7 drops at step 7, then exceeds 7 at step 8 despite U>1.
+128 senary suffix collisions confirmed.
+All first-crossing words through 20 steps matched the predicted maxima.

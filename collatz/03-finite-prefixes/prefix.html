@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>₩ · One more Collatz step</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102e34;background:#f7f5ed;font:17px/1.55 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:32px 22px 55px}header{border-top:4px solid;padding-top:12px;display:flex;justify-content:space-between;font:700 13px monospace;letter-spacing:.08em}
+h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;line-height:1.1}h1{font-size:clamp(38px,6vw,65px);margin:38px 0 16px}h2{font-size:28px;margin:32px 0 12px}
+p{max-width:66ch;margin:10px 0 18px}section{background:#fffef9;border:1px solid #c3cec7;border-radius:14px;margin:28px 0;padding:clamp(14px,3vw,30px)}
+nav,.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}input[type=range]{flex:auto;accent-color:#046957;min-width:90px}
+button,input[type=number]{padding:7px 11px;border:1px solid #90a89f;background:transparent;border-radius:6px;font:inherit;color:inherit}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{background:#123b3d;color:white}button:disabled{opacity:.4}
+input[type=number]{width:90px;text-align:center}nav{margin:14px 0 25px}nav button{font:14px monospace}code,.num{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+.num{font-size:clamp(20px,3vw,32px);overflow-wrap:anywhere;max-height:170px;overflow:auto;line-height:1.26;margin:6px 0 13px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.note{border-left:4px solid #b6532b;background:#fbede2;padding:14px 18px}
+#bits{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}b{display:inline-grid;place-items:center;font:600 15px monospace;width:25px;height:30px;border-radius:5px;background:#dde7ed}b.o{background:#066653;color:white}b.last{outline:2px solid #a34021;outline-offset:1px}
+.muted{color:#455e5f;font-size:14px}.line{border-top:1px solid #c3cec7;padding-top:15px;margin-top:18px}
+#walk{overflow-wrap:anywhere;line-height:1.8;max-height:180px;overflow:auto}footer{margin-top:36px;font-size:13px;color:#455e5f}a{color:#066653}
+</style></head><body><main>
+<header><span>₩ &nbsp; / &nbsp; COLLATZ III</span><span>01 · PARITY</span></header>
+<h1>One more Collatz step</h1>
+<p>Every finite stretch from the start of this pattern has a matching positive integer. Try moving from 5 to 6 steps. The old start still gets the first five right. What must change to get the sixth?</p>
+<section><label class="eyebrow" for="k">Number of steps</label>
+<div class="controls"><button id="back" aria-label="Previous step">−</button><input id="k" type="number" min="1" max="4096" value="6"><button id="forward" aria-label="Next step">+</button><input id="range" type="range" min="1" max="4096" value="6" aria-label="Choose number of steps"></div>
+<nav id="presets" aria-label="Sample lengths"></nav>
+<div class="eyebrow">Matching positive start</div><div class="num" id="seed"></div>
+<div id="stats" class="muted"></div><p class="note" id="change" aria-live="polite"></p>
+<div class="line eyebrow" id="interval"></div>
+<div id="bits"></div><div class="muted">O = odd input · E = even input · Outline = final decision</div>
+<div class="line eyebrow">Orbit endpoint</div><div class="num" id="end"></div>
+<div id="ok" class="muted"></div><details><summary>Inspect the first steps</summary><div id="walk" class="muted"></div></details></section>
+<h2>Why the start keeps changing</h2>
+<p>At step <i>k</i>, adding 2<sup>k</sup> to the start preserves all <i>k</i> earlier decisions. It changes the current value by a power of three, which is always odd, flipping the next decision. The display uses exact integer arithmetic.</p>
+<p>The pattern asks for the least cumulative odd count <i>a</i> such that 3<sup>128a</sup> · 4<sup>129</sup> ≥ 2<sup>128k</sup> · (<i>k</i> + 4)<sup>129</sup>. Every odd input uses (3x + 1)/2. Every even input uses x/2.</p>
+<h2>Where the finite test stops</h2>
+<p>Lean proves that every finite prefix works, yet no positive integer can follow the full infinite pattern, even with finitely many changes. The 4,096-step display is a sample. Other proposed escape patterns remain open.</p>
+<footer>Trevor Ponto’s moving-unit project · Codex calculations and verification · Works offline</footer>
+</main><script>
+const pattern="1111011101101101101101101101101101101101101101011011011011011010110110110110101101101101101011011011011010110110110101101101101011011011010110110110101101101101011011011010110110110101101101101011011011010110110110101101101101011011011010110110110101101101011011011010110110110101101101101011011010110110110101101101101011011010110110110101101101101011011011010110110101101101101011011011010110110101101101101011011011010110110101101101101011011010110110110101101101101011011010110110110101101101101011011010110110110101101101011011011010110110110101101101011011011010110110101101101101011011010110110110101101101101011011010110110110101101101011011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011010110110110101101101011011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110110";
+const el=id=>document.getElementById(id), rows=[{n:1n,y:1n,p:1n,a:0,lifts:0}];
+function extend(k){
+ while(rows.length<=k){
+  const j=rows.length-1; let {n,y,p,a,lifts}=rows[j]; const odd=pattern[j]==='1';
+  const change=Boolean(y&1n)!==odd;
+  if(change){ n+=1n<<BigInt(j);y+=p;lifts++ }
+  if(odd){p*=3n;a++;y=3n*y+1n}
+  y/=2n;rows.push({n,y,p,a,lifts,change})
+ }
+ return rows[k]
+}
+function render(v){
+ const k=Math.max(1,Math.min(4096,Math.trunc(+v)||1));
+ el('range').value=k;el('k').value=k;el('back').disabled=k===1;el('forward').disabled=k===4096;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(+b.textContent===k)));
+ const {n,y,p,a,lifts,change}=extend(k);
+ el('seed').textContent=n.toString(); el('end').textContent=y.toString();
+ el('stats').textContent=n.toString().length+' digits in the start · '+a+' odd inputs · '+(k-a)+' even inputs · '+lifts+' changes of start';
+ const before=rows[k-1], inc=k<=32?' = '+(1n<<BigInt(k-1)).toString():'';
+ el('change').textContent=(change?'Step '+k+' requires a new start. Add 2^'+(k-1)+inc+' to the previous start.':'Step '+k+' already agrees. Keep the previous start.')+(k>1?' The first '+(k-1)+' decisions stay fixed.':'');
+ const b=Math.max(0,k-48);
+ el('interval').textContent='Decisions '+(b+1)+'–'+k;
+ el('bits').innerHTML=pattern.slice(b,k).split('').map((c,i)=>'<b class="'+(c==='1'?'o':'')+(i+b+1===k?' last':'')+'">'+(c==='1'?'O':'E')+'</b>').join('');
+ let x=n, trail=[x.toString()];
+ for(let j=0;j<k;j++){
+  if(Number(x&1n)!==Number(pattern[j]))throw Error('Decision mismatch');
+  x=x&1n?(3n*x+1n)/2n:x/2n;
+  if(x<n)throw Error('Drop');
+  if(j<12)trail.push(x.toString());
+ }
+ if(x!==y)throw Error('Endpoint mismatch');
+ el('ok').textContent='Replayed all '+k+' steps. Every decision matched. No drop below the start.';
+ el('walk').textContent=trail.join(' → ')+(k>12?' → …':'');
+}
+for(const j of [1,5,6,8,16,32,64,128,512,1024,4096]){
+ const b=document.createElement('button');b.textContent=j;b.onclick=()=>render(j);el('presets').append(b)
+}
+el('k').onchange=e=>render(e.target.value);el('range').oninput=e=>render(e.target.value);
+el('back').onclick=()=>render(+el('k').value-1);el('forward').onclick=()=>render(+el('k').value+1);
+render(6);
+</script></body></html>
+

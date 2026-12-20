@@ -1,0 +1,23 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release) 
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+SHA256 2c1e26d960767cb2b4770b0a8b390b5401bf239c11ea27817f8fe3e3421102b5
+'MovingUnit.step_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.step_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.descent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.crossing_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_earlier_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.first_unique' depends on axioms: [propext]
+'MovingUnit.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.odd_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.long_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shifted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lift_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lift_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.odds_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.return_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. The finite premises of reduction are checked separately.

@@ -1,0 +1,4 @@
+M 28000000000000000000 minimum possible numerator and denominator from interval 10439860591 6586818670
+M 2361183241434822606848 minimum possible numerator and denominator from interval 114208327604 72057431991
+56 block checks passed, including the full odd-count distribution.
+Exact integer check for the 4096-step proportion passed.
