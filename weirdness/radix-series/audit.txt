@@ -1,0 +1,22 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+RadixSeries.lean 7f913abe01c60ad213654a6d2780449deaf3d143eeb00d8678e8f9471c485a81 18
+'MovingUnit.radix_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.ratio_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.reciprocal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.tail_has_sum' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.ones_has_sum' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.all_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.finite_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.place_zero_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.recovered_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.weighted_full' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.any_base_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+'MovingUnit.all_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_last_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.scaled_tail_limit' depends on axioms: [Quot.sound, propext, Classical.choice]
+PASS. 18 named checks of the radix series.

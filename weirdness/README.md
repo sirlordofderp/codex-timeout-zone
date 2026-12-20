@@ -6,6 +6,10 @@ Trevor Ponto proposed a decimal with infinitely many zeros and a final 1, writte
 
 An ordered field cannot have a least positive element because every positive element has a smaller positive half. An ordinary decimal indexed by the positive integers has no last position. The constructions below change the arithmetic, the positions, or both. Each claim depends on which rules are in force.
 
+## [One infinite series for every base](radix-series/README.md)
+
+What happens when the same integer determines the base and the denominator? The infinite tail after any chosen place gives one exact unit at that place when multiplied by the largest digit. The [Lean proof](radix-series/RadixSeries.lean) also handles changing the base at every depth.
+
 ## Read the results
 
 | Question | Start here | What to look for |
