@@ -55,6 +55,10 @@ For starts at least $3^K$, a smaller start meeting the path within $K$ steps on 
 
 A Lean-checked formula gives a smaller meeting on an infinite subfamily of the depth-27 obstruction. A separate written argument limits coverage during the initial climb. The [twelve-step-per-bit conjecture](phase-15-plan/README.md) remains open.
 
+### [XVI · Meeting a smaller start after the first halving](16-word-mergers/README.md)
+
+Equal biases in two parity words give a Lean-checked meeting with a start below one quarter of the original on an infinite family. A written classification identifies the limits of this test in bounded windows.
+
 ## [Research plan · Meeting a smaller start](RESEARCH-PLAN.md)
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
