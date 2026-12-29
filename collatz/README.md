@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · How long can a gap between successful starts be?
 
+**[XXI - Synchronization barrier](21-synchronization/README.md)**. The planned window statistic saves a vanishing fraction of starts at every deadline. A one-edge control isolates the need for exact propagation to the loop.
+
 **[XX - Window transfer](20-window-transfer/README.md)**. Exact counterexamples rule out combining only the two same-width counts. The written transfer proof makes a bound of $2^{n-\sqrt n}$ missed windows sufficient on arbitrarily large scales. Proving that upper bound remains open.
 
 **[Finish plan](finish-plan/README.md)**. Count missed windows on selected scales. The finite pilot passed. The upper estimate remains open.

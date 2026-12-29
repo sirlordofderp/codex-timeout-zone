@@ -1,0 +1,8 @@
+level identity passed through 15 bits
+n width unmatched_edges pinned_late pinned_windows peak_pinned_difference
+6 3 55 59 51 8
+8 3 191 240 222 18
+10 4 711 961 869 92
+12 4 2735 3850 3492 358
+14 4 10615 15368 14028 1340
+16 4 41439 61363 56098 5266

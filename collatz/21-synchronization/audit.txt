@@ -1,0 +1,44 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+MovingUnit.lean 2c1e26d960767cb2b4770b0a8b390b5401bf239c11ea27817f8fe3e3421102b5 19
+'MovingUnit.step_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.step_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.descent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.crossing_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_earlier_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.first_unique' depends on axioms: [propext]
+'MovingUnit.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.odd_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.long_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shifted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lift_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.lift_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.odds_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.return_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Escape.lean 3cbbe7ce82b5ae56ba532cb5ac063f3571a10354b115e4ff5d96316684d7183b 7
+'MovingUnit.correction_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.boxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.excursion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingUnit.orbit_extend' does not depend on any axioms
+'MovingUnit.repeat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_cross_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.no_cross_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+WindowTransfer.lean fc4954875d15f2d8770b59e4fe374ae5838d128c32a4c900e6008dfa81effb27 5
+'MovingUnit.size_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.late_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.late_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.late_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shared_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+SyncBarrier.lean 69059e5c8c363fd9b9114f72fa58a806abd545b3f4261debe64308c789e0c07c 6
+'MovingUnit.defect_only' does not depend on any axioms
+'MovingUnit.pin_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.pin_stays' depends on axioms: [Classical.choice, propext, Quot.sound]
+'MovingUnit.synced_late' depends on axioms: [propext]
+'MovingUnit.synced_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.sync_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 37 named checks in this run.

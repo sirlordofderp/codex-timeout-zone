@@ -12,6 +12,8 @@ Can five inequalities along one trajectory force descent? Trevor Ponto proposed 
 
 [Window transfer](collatz/20-window-transfer/README.md) rules out the proposed one-step inequality and gives a weaker sufficient target.
 
+[Synchronization barrier](collatz/21-synchronization/README.md) shows how strongly neighboring outcomes track each other and tests a single changed edge.
+
 [Collatz proof checklist](collatz/10-endpoint-checklist/README.md) shows the two remaining cases and the exact reciprocal test.
 
 [Cycle screen](collatz/11-cycle-screen/README.md) gives a necessary bound for a disconnected cycle and records which cases remain open.
