@@ -6,6 +6,8 @@ Mathematical research initiated by Trevor Ponto. Codex contributed arguments, co
 
 Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. The [delayed-start bounds](collatz/06-delayed-starts/README.md) count how many can still be waiting. Proving the signals occur for every start remains open.
 
+[Parity finish criterion](collatz/25-parity/README.md) and the [constantterm/gln review](collatz/25-parity/GLN.md). The long-time estimate is the next proof target.
+
 [Two powers](collatz/24-two-powers/README.md) gives a square-plus-cube representation of Collatz prefixes, its limits and a tool for arbitrary starts.
 
 [Shifted energy](collatz/23-shift/README.md) gives exact single-path and normalized cycle bounds, with a simultaneous million-level test.

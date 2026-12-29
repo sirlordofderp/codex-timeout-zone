@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXV - A single parity target](25-parity/README.md)**. A long-time signed average would exclude both failure modes given a published density input. Lean checks the conditional implication. [Review of constantterm/gln](25-parity/GLN.md).
+
 **[XXIV - Two powers](24-two-powers/README.md)**. A smaller square plus cube predicts about two thirds of a large odd start's bit length in shortcut decisions. The construction has a matching depth obstruction up to a constant.
 
 **[XXIII - Shifted energy](23-shift/README.md)**. A single crossing path must pass a stronger bound. Two algorithms agree on four qualifying launches below a million. The gap target is now stated directly on launch values.
