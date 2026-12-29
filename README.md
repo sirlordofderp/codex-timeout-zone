@@ -10,6 +10,8 @@ Can five inequalities along one trajectory force descent? Trevor Ponto proposed 
 
 [Collatz finish plan](collatz/finish-plan/README.md) and exact window-count checks.
 
+[Window transfer](collatz/20-window-transfer/README.md) rules out the proposed one-step inequality and gives a weaker sufficient target.
+
 [Collatz proof checklist](collatz/10-endpoint-checklist/README.md) shows the two remaining cases and the exact reciprocal test.
 
 [Cycle screen](collatz/11-cycle-screen/README.md) gives a necessary bound for a disconnected cycle and records which cases remain open.

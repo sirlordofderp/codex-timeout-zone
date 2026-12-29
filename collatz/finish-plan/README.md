@@ -1,5 +1,7 @@
 # A plan to close the Collatz gap
 
+**Update.** [Window transfer](../20-window-transfer/README.md) supersedes the first numerical target and rejects the same-width marginal bound. Retain the exact intersection calculation.
+
 Trevor Ponto asked Codex and Dave for a finish plan. This is a proposal with two written obstructions and a conditional deduction from [XIX](../19-gap-bounds/README.md). The required upper estimate is **open**. No numerical extrapolation is used.
 
 ## What would finish the proof

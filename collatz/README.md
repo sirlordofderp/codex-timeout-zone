@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · How long can a gap between successful starts be?
 
+**[XX - Window transfer](20-window-transfer/README.md)**. Exact counterexamples rule out combining only the two same-width counts. The written transfer proof makes a bound of $2^{n-\sqrt n}$ missed windows sufficient on arbitrarily large scales. Proving that upper bound remains open.
+
 **[Finish plan](finish-plan/README.md)**. Count missed windows on selected scales. The finite pilot passed. The upper estimate remains open.
 
 **[XIX - Gap bounds](19-gap-bounds/README.md)** gives a sublinear upper bound for every large cutoff. Any failure would force growing runs of failures in every sufficiently large interval of the stated size. Lean checks the inverse approximation. The bounds remain compatible.

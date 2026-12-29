@@ -1,0 +1,4 @@
+5 43 3 16 43 [107, 108, 124] [62, 70, 70]
+12 115 4 115 112 [12386, 12387, 12699, 14268, 14779] [118, 118, 118, 118]
+single-slot excess over independence 1024
+10000 shared-source controls passed
