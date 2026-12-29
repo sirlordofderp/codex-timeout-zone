@@ -1,0 +1,15 @@
+Odd residue check through 12 bits, exhaustive window checks through 14
+n samples pin7 max_time | width hits hit_on_pinned_map
+1000 96 14 5512
+pair differences (ordinary, pinned, denominator) -64 1366610 9600000
+64 638 24 36
+139 1386 1 15
+2000 96 17 10531
+pair differences (ordinary, pinned, denominator) -387 3318602 19200000
+64 702 32 45
+139 1525 0 17
+4000 96 22 21223
+pair differences (ordinary, pinned, denominator) 487 8588352 38400000
+64 766 44 57
+139 1664 1 22
+Rate and inverse (rounded) 0.007225546 138.397845

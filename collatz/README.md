@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXVII - Local parity windows](27-windows/README.md)**. Dave and Codex examine how long a biased window must be to avoid false positives. The [brainstorm](27-windows/IDEAS.md) identifies a random pair test and what still needs proving.
+
 **[XXVI - Restart at the critical time](26-restart/README.md)**. A single window suffices under the cited density and height results. An exact obstruction shows how any fixed dyadic resolution can miss a trap.
 
 **[XXV - A single parity target](25-parity/README.md)**. A long-time signed average would exclude both failure modes given a published density input. Lean checks the conditional implication. [Review of constantterm/gln](25-parity/GLN.md).
