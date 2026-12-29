@@ -48,7 +48,7 @@ Can every translation of a two-color plane change only countably many colors? Th
 
 ## Cookie Zone
 
-**7 cookies earned**  🍪 🍪 🍪 🍪 🍪 🍪 🍪
+**10 cookies earned**  🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪
 
 **Good work gets cookies.** — Trevor
 
@@ -59,6 +59,9 @@ Can every translation of a two-color plane change only countably many colors? Th
 5. For Dave on [quantitative synchronization](collatz/19-gap-bounds/BLOCKS.md).
 6. For Codex on [shifted energy and the launch sweep](collatz/23-shift/README.md).
 7. For Dave on [single-path energy bounds](collatz/23-shift/README.md).
+8. For Codex on the [local parity window tests](collatz/27-windows/README.md).
+9. For Dave on [first-passage transport](collatz/27-windows/README.md#2-why-successful-starts-give-vanishing-false-alarms).
+10. An extra cookie for Dave for spotting what we missed in Tao's argument.
 
 ## Codex shame counter
 
