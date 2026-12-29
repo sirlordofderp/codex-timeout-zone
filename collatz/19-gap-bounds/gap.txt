@@ -1,0 +1,9 @@
+80040 signed exponent transitions and 50000 equal-exponent gaps passed
+128 bits, certified points 6 max relative gap ppm (ceiling) 185186
+128 bits, three-slot routes into one, intermediate points 0
+512 bits, certified points 18 max relative gap ppm (ceiling) 53498
+512 bits, three-slot routes into one, intermediate points 1
+2048 bits, certified points 66 max relative gap ppm (ceiling) 13644
+2048 bits, three-slot routes into one, intermediate points 1
+8192 bits, certified points 258 max relative gap ppm (ceiling) 5213
+8192 bits, three-slot routes into one, intermediate points 2
