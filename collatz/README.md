@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXIV - Two powers](24-two-powers/README.md)**. A smaller square plus cube predicts about two thirds of a large odd start's bit length in shortcut decisions. The construction has a matching depth obstruction up to a constant.
+
 **[XXIII - Shifted energy](23-shift/README.md)**. A single crossing path must pass a stronger bound. Two algorithms agree on four qualifying launches below a million. The gap target is now stated directly on launch values.
 
 **[XXII - Peak alarms](22-peak/README.md)**. Divergence forces live alarms in every sufficiently large square crossing interval. A separate test covers bounded cycles. Six Lean checks and a million-peak pilot support the reduction. The universal estimates remain open.

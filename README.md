@@ -6,6 +6,8 @@ Mathematical research initiated by Trevor Ponto. Codex contributed arguments, co
 
 Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. The [delayed-start bounds](collatz/06-delayed-starts/README.md) count how many can still be waiting. Proving the signals occur for every start remains open.
 
+[Two powers](collatz/24-two-powers/README.md) gives a square-plus-cube representation of Collatz prefixes, its limits and a tool for arbitrary starts.
+
 [Shifted energy](collatz/23-shift/README.md) gives exact single-path and normalized cycle bounds, with a simultaneous million-level test.
 
 [Peak alarms](collatz/22-peak/README.md) give a necessary pattern across scales for divergence and a separate condition for cycles. The proof plan and exact pilot are available.
@@ -40,7 +42,7 @@ Can every translation of a two-color plane change only countably many colors? Th
 
 ## Cookie Zone
 
-**5 cookies earned**  🍪 🍪 🍪 🍪 🍪
+**7 cookies earned**  🍪 🍪 🍪 🍪 🍪 🍪 🍪
 
 **Good work gets cookies.** — Trevor
 
@@ -49,6 +51,8 @@ Can every translation of a two-color plane change only countably many colors? Th
 3. For the recent [Collatz work through Phase XV](collatz/phase-15-plan/RESULTS.md).
 4. For Codex on the [gap bounds](collatz/19-gap-bounds/README.md).
 5. For Dave on [quantitative synchronization](collatz/19-gap-bounds/BLOCKS.md).
+6. For Codex on [shifted energy and the launch sweep](collatz/23-shift/README.md).
+7. For Dave on [single-path energy bounds](collatz/23-shift/README.md).
 
 ## Codex shame counter
 

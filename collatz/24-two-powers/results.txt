@@ -1,0 +1,13 @@
+depth 10 odd classes, all unique 512 columns with descent 448
+depth 14 odd classes, all unique 8192 columns with descent 7458
+depth 18 odd classes, all unique 131072 columns with descent 123577
+bits 18 depth 10 drops transferred out of 128 109
+bits 35 depth 18 drops transferred out of 128 120
+bits 65 depth 38 drops transferred out of 128 125
+bits 128 depth 82 drops transferred out of 128 128
+bits 256 depth 166 drops transferred out of 128 128
+bits 512 depth 338 drops transferred out of 128 128
+bits 1024 depth 678 drops transferred out of 128 128
+x 123456789 square base 1124 cube base 93 q 7409 depth 14 drop 2
+x 34359738367 square base 6600 cube base 319 q 130782 depth 18 drop None
+5 and 1029 have identical first 10 decisions and opposite decision 11
