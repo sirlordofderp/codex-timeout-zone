@@ -1,0 +1,13 @@
+Launches clearing preliminary square test 4
+Largest shortcut value through first weak drop (value, launch) (28495741760, 704511)
+Exact launch, level and peak triples matched 44
+level_min level_max peak launch shortcut_steps
+28 29 890 27 22
+30 31 1079 27 36
+32 32 1079 31 33
+33 40 1619 31 34
+41 47 2429 31 35
+48 49 2429 47 34
+50 60 3644 47 35
+61 67 4616 47 41
+64 67 4616 63 43

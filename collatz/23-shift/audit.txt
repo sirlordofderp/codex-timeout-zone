@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+ShiftEnergy.lean be3ae7147241a1810114674038c3a58ef00fed1f327e7ea0ca8d13971bfbcf22 5
+'MovingUnit.shift_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shift_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shift_propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shift_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.shift_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 5 named checks in this run.

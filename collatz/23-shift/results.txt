@@ -1,0 +1,10 @@
+XXII total alarms 34
+Single path shifted bound 7
+Exact last-exit and first-crossing geometry 6
+All 814 complete levels match independent launch enumeration
+factor 0 live levels 40 largest 67 both 6 linked 6 largest linked 33
+factor 1 live levels 33 largest 60 both 3 linked 3 largest linked 30
+factor 2 live levels 5 largest 32 both 0 linked 0 largest linked None
+factor 4 live levels 0 largest None both 0 linked 0 largest linked None
+factor 8 live levels 0 largest None both 0 linked 0 largest linked None
+Peaks with a level surviving four times bit length []

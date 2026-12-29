@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXIII - Shifted energy](23-shift/README.md)**. A single crossing path must pass a stronger bound. Two algorithms agree on four qualifying launches below a million. The gap target is now stated directly on launch values.
+
 **[XXII - Peak alarms](22-peak/README.md)**. Divergence forces live alarms in every sufficiently large square crossing interval. A separate test covers bounded cycles. Six Lean checks and a million-peak pilot support the reduction. The universal estimates remain open.
 
 ## Previous question · How long can a gap between successful starts be?

@@ -1,0 +1,9 @@
+Levels 3 through 1000000 peak ceiling 1499999999999
+Intervals 9 distinct peaks 6
+Direct agreement 3..816
+Last interval (first, last, peak, launch, steps) (61, 67, 4616, 47, 41)
+factor 0 live levels 40 largest 67 both 6 linked 6 largest linked 33
+factor 1 live levels 33 largest 60 both 3 linked 3 largest linked 30
+factor 2 live levels 5 largest 32 both 0 linked 0 largest linked None
+factor 4 live levels 0 largest None both 0 linked 0 largest linked None
+factor 8 live levels 0 largest None both 0 linked 0 largest linked None
