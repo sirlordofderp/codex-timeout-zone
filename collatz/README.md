@@ -2,7 +2,11 @@
 
 Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Codex developed the mathematical arguments, tests and Lean proofs. **Collatz remains open here.**
 
-## Active question · Can the filters cover every start?
+## Active question · How long can a gap between successful starts be?
+
+**[XVIII · Consecutive starts](18-consecutive/README.md)** gives a written construction of arbitrarily long blocks reaching a common target coprime to three. Lean checks the routing and bounded-gap implication given a synchronized block. A single counterexample would force arbitrarily long runs of counterexamples. The unresolved task is to bound the gaps between starts reaching a power of two. [Source review](18-consecutive/SOURCES.md)
+
+## Earlier coverage test
 
 Use T(x) = x/2 for even inputs and (3x+1)/2 for odd inputs. Reaching any power of two settles the entire path.
 
@@ -16,7 +20,7 @@ Use T(x) = x/2 for even inputs and (3x+1)/2 for odd inputs. Reaching any power o
 
 **Retired as proof strategies** · Counting rare survivors, enlarging fixed-depth same-prefix searches and extending the first-climb argument alone cannot establish coverage. Keep finite checks as controls. The twelve-steps-per-bit target is an optional stronger conjecture.
 
-**Next proof obligation** · Show that every longer ending at one fixed width agrees with some shorter ending for all prefixes, or give an independent argument bounding the number of distinct functions. A candidate proof by orbit meetings must allow the comparison depth to grow on the all-ones prefixes in XVII. A sampled equality is insufficient.
+**Alternative proof obligation** · Show that every longer ending at one fixed width agrees with some shorter ending for all prefixes, or give an independent argument bounding the number of distinct functions. A candidate proof by orbit meetings must allow the comparison depth to grow on the all-ones prefixes in XVII. A sampled equality is insufficient.
 
 <details>
 <summary>Earlier signal strategy and the full research history</summary>
