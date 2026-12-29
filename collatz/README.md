@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · How long can a gap between successful starts be?
 
+**[Finish plan](finish-plan/README.md)**. Count missed windows on selected scales. The finite pilot passed. The upper estimate remains open.
+
 **[XIX - Gap bounds](19-gap-bounds/README.md)** gives a sublinear upper bound for every large cutoff. Any failure would force growing runs of failures in every sufficiently large interval of the stated size. Lean checks the inverse approximation. The bounds remain compatible.
 
 **[XVIII · Consecutive starts](18-consecutive/README.md)** gives a written construction of arbitrarily long blocks reaching a common target coprime to three. Lean checks the routing and bounded-gap implication given a synchronized block. A single counterexample would force arbitrarily long runs of counterexamples. The unresolved task is to bound the gaps between starts reaching a power of two. [Source review](18-consecutive/SOURCES.md)

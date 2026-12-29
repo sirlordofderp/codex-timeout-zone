@@ -1,0 +1,6 @@
+2046 words and 4092 legal representative paths passed
+K 16 central mean length cap per unit width, rounded up to millionths 196381
+K 64 central mean length cap per unit width, rounded up to millionths 99347
+K 256 central mean length cap per unit width, rounded up to millionths 49820
+K 1024 central mean length cap per unit width, rounded up to millionths 24928
+K 4096 central mean length cap per unit width, rounded up to millionths 12467

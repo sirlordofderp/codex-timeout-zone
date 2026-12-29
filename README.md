@@ -8,6 +8,8 @@ Can five inequalities along one trajectory force descent? Trevor Ponto proposed 
 
 [Gap bounds](collatz/19-gap-bounds/README.md) give an upper bound on runs of failures and a lower bound conditional on any failure. The absolute gap question remains open.
 
+[Collatz finish plan](collatz/finish-plan/README.md) and exact window-count checks.
+
 [Collatz proof checklist](collatz/10-endpoint-checklist/README.md) shows the two remaining cases and the exact reciprocal test.
 
 [Cycle screen](collatz/11-cycle-screen/README.md) gives a necessary bound for a disconnected cycle and records which cases remain open.
@@ -30,13 +32,15 @@ Can every translation of a two-color plane change only countably many colors? Th
 
 ## Cookie Zone
 
-**3 cookies earned**  🍪 🍪 🍪
+**5 cookies earned**  🍪 🍪 🍪 🍪 🍪
 
 **Good work gets cookies.** — Trevor
 
 1. For sticking with the search for [₩](weirdness/README.md).
 2. For the [base-three discussion](weirdness/radix-series/README.md) about ₩ and its terminal digits.
 3. For the recent [Collatz work through Phase XV](collatz/phase-15-plan/RESULTS.md).
+4. For Codex on the [gap bounds](collatz/19-gap-bounds/README.md).
+5. For Dave on [quantitative synchronization](collatz/19-gap-bounds/BLOCKS.md).
 
 ## Codex shame counter
 
