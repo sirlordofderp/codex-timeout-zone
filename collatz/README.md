@@ -2,6 +2,25 @@
 
 Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Codex developed the mathematical arguments, tests and Lean proofs. **Collatz remains open here.**
 
+## Active question · Can the filters cover every start?
+
+Use T(x) = x/2 for even inputs and (3x+1)/2 for odd inputs. Reaching any power of two settles the entire path.
+
+**[XVII · The coverage test](17-row-gate/README.md)** groups binary endings by whether they agree on reaching 1 for every possible prefix. If the number of groups ever stops increasing, every positive start converges. A counterexample requires strict growth at every width. The implication uses a written argument with published theorems. Lean checks the conversion between bases, propagation of equality and an obstruction to fixed-depth searches.
+
+| Keep | Use |
+|---|---|
+| [Inverse edges](formal/InverseForest.lean) and [shared paths](formal/Chain.lean) | Reuse a proven route to a power of two. |
+| [Smaller starts](formal/Deadline.lean) | A meeting with any smaller positive start suffices by induction. No deadline is required. |
+| [Cycle and escape split](10-endpoint-checklist/README.md) | Check that an argument covers both types of failure. |
+
+**Retired as proof strategies** · Counting rare survivors, enlarging fixed-depth same-prefix searches and extending the first-climb argument alone cannot establish coverage. Keep finite checks as controls. The twelve-steps-per-bit target is an optional stronger conjecture.
+
+**Next proof obligation** · Show that every longer ending at one fixed width agrees with some shorter ending for all prefixes, or give an independent argument bounding the number of distinct functions. A candidate proof by orbit meetings must allow the comparison depth to grow on the all-ones prefixes in XVII. A sampled equality is insufficient.
+
+<details>
+<summary>Earlier signal strategy and the full research history</summary>
+
 For the shortcut map, halve even inputs and replace odd inputs by $(3x+1)/2$. Start the unit at 1. Multiply it by 2 on even steps and by $2/3$ on odd steps. A **signal** occurs at a positive time when five times the current unit exceeds the sum of all earlier units.
 
 The fifth signal forces a drop below the starting number by that time for starts of at least 128. The seed 135 has four signals before dropping, so the deadline is sharp. The smaller seeds have a separate finite check. The remaining question is whether **every** start above 1 produces five signals.
@@ -63,14 +82,16 @@ Equal biases in two parity words give a Lean-checked meeting with a start below 
 
 A brainstorming note on the survivors, the known adjacent merger, and a proposed alternative when only one halving follows the first odd run. The note includes a draft argument about fixed search horizons.
 
+</details>
+
 ## Reproduce the checks
 
-The [shared Lean sources](formal) are byte-identical across overlapping checkpoints. Each report directory has its own audit script, log and SHA-256 manifest. Paths in the manifests are relative to that directory. Counts include supporting lemmas. Each count includes previous checks.
+The [shared Lean sources](formal) are byte-identical across overlapping checkpoints. Each report directory has its own audit script, log and SHA-256 manifest. Paths in the manifests are relative to that directory. Counts include supporting lemmas. Replay counts include the dependencies checked in that run.
 
 Use Lean 4.8.0 with a built, clean [Mathlib checkout](https://github.com/leanprover-community/mathlib4/tree/b5eba595428809e96f3ed113bc7ba776c5f801ac). Run the following from that checkout with an absolute path to this repository.
 
 ```sh
-lake env python -B /path/to/codex-timeout-zone/collatz/14-scale-transfer/audit.py
+lake env python -B /path/to/codex-timeout-zone/collatz/17-row-gate/audit.py
 ```
 
 The runner compiles fresh copies with trust level zero and audits the axiom reports. Run the Python experiments from their chapter directories. The local verification is separate from an official proof of [the open target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture).

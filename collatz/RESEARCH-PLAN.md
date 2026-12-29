@@ -1,5 +1,7 @@
 # Collatz research plan · Can a smaller start meet us before we drop?
 
+**Archived plan.** See the [current coverage test](17-row-gate/README.md) and [active proof obligations](README.md).
+
 Trevor Ponto proposed the ₩ scales, the all-base construction and the four-square route. Codex prepared this brainstorming note after [Checkpoint VII](07-four-squares/README.md). **Planning only.** The algebra below is written work. No new Lean checks, search results or solution are claimed.
 
 **Recommendation.** Look for a smaller positive start that reaches the same state. Use the length of the first run of odd inputs to choose that start. Test this against ordinary descent and known adjacent mergers before investing in a large search.
