@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXVI - Restart at the critical time](26-restart/README.md)**. A single window suffices under the cited density and height results. An exact obstruction shows how any fixed dyadic resolution can miss a trap.
+
 **[XXV - A single parity target](25-parity/README.md)**. A long-time signed average would exclude both failure modes given a published density input. Lean checks the conditional implication. [Review of constantterm/gln](25-parity/GLN.md).
 
 **[XXIV - Two powers](24-two-powers/README.md)**. A smaller square plus cube predicts about two thirds of a large odd start's bit length in shortcut decisions. The construction has a matching depth obstruction up to a constant.
