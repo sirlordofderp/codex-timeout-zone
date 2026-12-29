@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac
+PeakBarrier.lean ddfb7039ae3f3183eaab4efd3f45927bb8a4e907703e919b5593138427fcdd8f 6
+'MovingUnit.peak_tel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.peak_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.peak_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.peak_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.peak_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MovingUnit.peak_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 6 named checks in this run.

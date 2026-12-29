@@ -1,0 +1,20 @@
+Forward and reverse agree for 3..5000
+Also pass the deep slope test 34
+Peak range 3..1000000, alarms 34
+First [5, 8, 17, 26, 53, 80, 107, 161, 242, 350] last [63665, 74222, 83501, 95498, 125252, 177146, 252233, 378350, 425645, 638468]
+Longest discharge (steps, peak) (68, 38546)
+Deadline 1 times bit length, live 30 last [177146, 252233, 378350, 425645, 638468]
+Deadline 2 times bit length, live 21 last [177146, 252233, 378350, 425645, 638468]
+Deadline 4 times bit length, live 9 last [395, 593, 728, 890, 38546]
+Deadline 8 times bit length, live 1 last [107]
+m=3..816, deadline factor 0 covered 729 largest covered 799
+m=3..816, deadline factor 1 covered 702 largest covered 799
+m=3..816, deadline factor 2 covered 671 largest covered 799
+m=3..816, deadline factor 4 covered 57 largest covered 196
+m=3..816, deadline factor 8 covered 2 largest covered 10
+Joint survivors at 4 steps per binary digit [107, 161, 242, 350, 395, 593, 728, 890, 38546]
+10 99 alarms 4 worst 26 H/x (rounded) 1.224055
+100 999 alarms 8 worst 890 H/x (rounded) 6.70719
+1000 9999 alarms 6 worst 4616 H/x (rounded) 19.939376
+10000 99999 alarms 8 worst 83501 H/x (rounded) 1.179881
+100000 999999 alarms 6 worst 638468 H/x (rounded) 2.540354

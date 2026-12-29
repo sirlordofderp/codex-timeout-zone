@@ -2,7 +2,11 @@
 
 Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Codex developed the mathematical arguments, tests and Lean proofs. **Collatz remains open here.**
 
-## Active question · How long can a gap between successful starts be?
+## Active question · Can a large rise and a long wait coexist?
+
+**[XXII - Peak alarms](22-peak/README.md)**. Divergence forces live alarms in every sufficiently large square crossing interval. A separate test covers bounded cycles. Six Lean checks and a million-peak pilot support the reduction. The universal estimates remain open.
+
+## Previous question · How long can a gap between successful starts be?
 
 **[XXI - Synchronization barrier](21-synchronization/README.md)**. The planned window statistic saves a vanishing fraction of starts at every deadline. A one-edge control isolates the need for exact propagation to the loop.
 
