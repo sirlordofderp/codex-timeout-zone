@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXXV - Directional obstruction](35-direction/README.md)**. Both directions can have order 1/n in a single comparison map. [Next test](35-direction/NEXT.md) retains the order of odd outputs.
+
 **[XXXIV - Every-scale separation](34-period/README.md)**. A periodic counting proof replaces the shared-padding lower bound. A single wrong edge survives the test.
 
 **[XXXIII - Shared higher digits](33-shared/README.md)**. One bit per scale suffices under a cumulative disagreement estimate. Early meetings cannot supply it.
