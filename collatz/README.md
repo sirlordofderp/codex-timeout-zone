@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXXI - Infinite attachment](31-attachment/README.md)**. A sparse subset of a single infinite dyadic interval suffices if every member reaches 1 in internal hyperinteger time.
+
 **[XXX - Wave and shift rank](30-wave/README.md)**. Lean excludes every eventually periodic component separator. The binary basin matrix has rank one or infinite rank.
 
 **[XXIX - A one-edge obstruction](29-obstruction/README.md)**. Two comparison maps preserve all sufficiently high passage histories and fixed binary and ternary congruences. Their late visit rates can approach opposite extremes.
