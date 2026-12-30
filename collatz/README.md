@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can every component be linked to 1?
 
+**[XXXVIII - Simultaneous cuts](38-cuts/README.md)**. All-cut bounds, the four-request repair and a [stopped-path witness estimate](38-cuts/STOP.md). The root term remains.
+
 **[XXXVII - Sparse component plan](37-plan/README.md)**. A written reduction to sparse groups, exact local tests and a proposed allocation proof.
 
 **[XXXVI - Weighted triangles](36-triangles/README.md)**. A 131/360 asymptotic upper bound on each direction, with a Lean-checked weight certificate.
