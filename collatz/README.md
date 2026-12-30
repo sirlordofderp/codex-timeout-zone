@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXIX - A one-edge obstruction](29-obstruction/README.md)**. Two comparison maps preserve all sufficiently high passage histories and fixed binary and ternary congruences. Their late visit rates can approach opposite extremes.
+
 **[XXVIII - A single ternary residue](28-ternary/README.md)**. Failure forces a finite quota of visits to 8 modulo 9. The late-visit probability still needs an upper bound.
 
 **[XXVII - Local parity windows](27-windows/README.md)**. Dave and Codex examine how long a biased window must be to avoid false positives. The [brainstorm](27-windows/IDEAS.md) identifies a random pair test and what still needs proving.
