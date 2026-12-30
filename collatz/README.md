@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXXIV - Every-scale separation](34-period/README.md)**. A periodic counting proof replaces the shared-padding lower bound. A single wrong edge survives the test.
+
 **[XXXIII - Shared higher digits](33-shared/README.md)**. One bit per scale suffices under a cumulative disagreement estimate. Early meetings cannot supply it.
 
 **[XXXII - Universal attachment plan](32-plan/README.md)**. A proposed binary influence test with explicit rejection criteria.
