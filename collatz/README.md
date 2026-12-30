@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXXVI - Weighted triangles](36-triangles/README.md)**. A 131/360 asymptotic upper bound on each direction, with a Lean-checked weight certificate.
+
 **[XXXV - Directional obstruction](35-direction/README.md)**. Both directions can have order 1/n in a single comparison map. [Next test](35-direction/NEXT.md) retains the order of odd outputs.
 
 **[XXXIV - Every-scale separation](34-period/README.md)**. A periodic counting proof replaces the shared-padding lower bound. A single wrong edge survives the test.
