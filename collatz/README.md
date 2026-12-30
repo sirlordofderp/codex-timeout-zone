@@ -4,6 +4,8 @@ Trevor Ponto proposed tracking a changing positional unit and its reciprocal. Co
 
 ## Active question · Can a large rise and a long wait coexist?
 
+**[XXXII - Universal attachment plan](32-plan/README.md)**. A proposed binary influence test with explicit rejection criteria.
+
 **[XXXI - Infinite attachment](31-attachment/README.md)**. A sparse subset of a single infinite dyadic interval suffices if every member reaches 1 in internal hyperinteger time.
 
 **[XXX - Wave and shift rank](30-wave/README.md)**. Lean excludes every eventually periodic component separator. The binary basin matrix has rank one or infinite rank.

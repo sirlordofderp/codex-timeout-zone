@@ -6,6 +6,8 @@ Mathematical research initiated by Trevor Ponto. Codex contributed arguments, co
 
 Can five inequalities along one trajectory force descent? Trevor Ponto proposed tracking a moving unit together with its reciprocal. The [five-signal theorem](collatz/05-hollow-purple/README.md) gives a sharp deadline for a drop once the signals occur. The [delayed-start bounds](collatz/06-delayed-starts/README.md) count how many can still be waiting. Proving the signals occur for every start remains open.
 
+[Universal attachment plan](collatz/32-plan/README.md) tests separation by single binary digit changes.
+
 [Infinite attachment](collatz/31-attachment/README.md) gives an explicit odd family and a one-interval criterion for hyperinteger paths.
 
 [Wave and shift rank](collatz/30-wave/README.md) proves that a disconnected wave would require infinitely many distinct label tails.
